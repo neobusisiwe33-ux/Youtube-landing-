@@ -1,10 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
 </head>
 <body>
-$END$
+
+<!-- HEADER -->
+<header>
+
+    <div class="left-header">
+
+        <button id="menuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="logo">
+            <i class="fab fa-youtube"></i>
+            <span>YouTube</span>
+        </div>
+
+    </div>
+
+    <div class="search-container">
+
+        <input type="text" placeholder="Search">
+
+        <button>
+            <i class="fas fa-search"></i>
+        </button>
+
+    </div>
+
+    <div class="right-header">
+
+        <button id="darkBtn">
+            <i class="fas fa-moon"></i>
+        </button>
+
+        <button id="loginBtn">
+            <i class="fas fa-user"></i>
+        </button>
+
+    </div>
+
+</header>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar" id="sidebar">
+
+    <ul>
+
+        <li><i class="fas fa-home"></i> Home</li>
+
+        <li><i class="fas fa-fire"></i> Trending</li>
+
+        <li><i class="fas fa-music"></i> Music</li>
+
+        <li><i class="fas fa-gamepad"></i> Gaming</li>
+
+        <li><i class="fas fa-newspaper"></i> News</li>
+
+        <li><i class="fas fa-trophy"></i> Sports</li>
+
+        <li><i class="fas fa-film"></i> Movies</li>
+
+        <li><i class="fas fa-graduation-cap"></i> Learning</li>
+
+        <li><i class="fas fa-history"></i> History</li>
+
+        <li><i class="fas fa-clock"></i> Watch Later</li>
+
+        <li><i class="fas fa-thumbs-up"></i> Liked Videos</li>
+
+        <li><i class="fas fa-download"></i> Downloads</li>
+
+        <li><i class="fas fa-cog"></i> Settings</li>
+
+        <li><i class="fas fa-question-circle"></i> Help</li>
+
+    </ul>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+
+<main>
+
+    <div class="categories">
+
+        <button class="active filter-btn" data-category="all">All</button>
+        <button class="filter-btn" data-category="coding">Coding</button>
+        <button class="filter-btn" data-category="gaming">Gaming</button>
+        <button class="filter-btn" data-category="music">Music</button>
+
+    </div>
+
+    <div class="video-grid">
+
+        <!-- VIDEO 1 -->
+
+        <div class="video-card" data-category="coding">
+
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=400&h=220&fit=crop">
+
+            <div class="video-info">
+
+                <h4>HTML Full Course</h4>
+                <p>Programming Hub</p>
+
+                <p>250K views • 2 days ago</p>
+
+            </div>
+
+        </div>
+
+        <!-- VIDEO 2 -->
+
+        <div class="video-card" data-category="gaming">
+
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=220&fit=crop">
+
+            <div class="video-info">
+
+                <h4>Top 10 Gaming Moments</h4>
+
+                <p>Gaming Zone</p>
+
+                <p>1.2M views • 1 week ago</p>
+
+            </div>
+
+        </div>
+
+        <!-- VIDEO 3 -->
+
+        <div class="video-card" data-category="music">
+
+            <img src="https://picsum.photos/400/220?3">
+
+            <div class="video-info">
+
+                <h4>Summer Mix 2026</h4>
+
+                <p>Music Vibes</p>
+
+                <p>900K views • 3 days ago</p>
+
+            </div>
+
+        </div>
+
+        <!-- VIDEO 4 -->
+
+        <div class="video-card" data-category="coding">
+
+            <img src="https://picsum.photos/400/220?4">
+
+            <div class="video-info">
+
+                <h4>JavaScript Masterclass</h4>
+
+                <p>Code World</p>
+
+                <p>500K views • 5 days ago</p>
+
+            </div>
+
+        </div>
+
+        <!-- VIDEO 5 -->
+
+        <div class="video-card" data-category="gaming">
+
+            <img src="https://picsum.photos/400/220?5">
+
+            <div class="video-info">
+
+                <h4>Best FPS Games</h4>
+
+                <p>Game Pro</p>
+
+                <p>300K views • 1 day ago</p>
+
+            </div>
+
+        </div>
+
+        <!-- VIDEO 6 -->
+
+        <div class="video-card" data-category="music">
+
+            <img src="https://picsum.photos/400/220?6">
+
+            <div class="video-info">
+
+                <h4>Relaxing Music</h4>
+
+                <p>LoFi Studio</p>
+
+                <p>800K views • 2 weeks ago</p>
+
+            </div>
+
+        </div>
+
+        <!-- VIDEO 7 -->
+
+        <div class="video-card" data-category="fashion">
+
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&h=220&fit=crop">
+
+            <div class="video-info">
+
+                <h4>Fashion outfits ideas</h4>
+
+                <p>Lastest Fashion</p>
+
+                <p>100K views • 5 days ago</p>
+
+            </div>
+
+        </div>
+
+        <!-- VIDEO 8 -->
+
+        <div class="video-card" data-category="sports">
+            <img
+                    src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400&h=220&fit=crop"
+                    alt="Sports Update">
+
+            <div class="video-info">
+                <h4>Latest Sports Update</h4>
+                <p>Sports Central</p>
+                <p>980K views • 5 hours ago</p>
+            </div>
+        </div>
+
+        <!-- VIDEO 9 -->
+
+        <div class="video-card" data-category="music">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=400&h=220&fit=crop"
+                 alt="House Music DJ">
+
+            <div class="video-info">
+                <h4>Best House Music Mix 2026</h4>
+                <p>Deep House Nation</p>
+                <p>3.4M views • 2 days ago</p>
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+<!-- LOGIN MODAL -->
+
+<div class="modal" id="loginModal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <h2>Login</h2>
+
+        <input type="email" placeholder="Email">
+
+        <input type="password" placeholder="Password">
+
+        <button>Login</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
